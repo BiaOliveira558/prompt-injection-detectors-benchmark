@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Segredos (chave da API)
+.env
+
+# Dados e modelos (baixados do Hugging Face, não versionados)
+data/
+models/
+*.safetensors
+*.bin
+
+# MLflow
+mlruns/
